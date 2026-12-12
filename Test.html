@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Winter Grammar Challenge ❄️ Past Continuous Test</title>
+<meta name="claude:search" content="Interactive winter-themed English grammar quiz on Past Continuous with 25 multiple-choice questions, instant feedback with Russian explanations, a score ring and a mistakes review. Snowflakes, snowmen and fir trees on a blue background. Also known as an online English test for students.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg1:#5ec3ff;--bg2:#b9e6ff;--bg3:#e9d9ff;--card:#ffffffee;--ink:#1b3a63;--mut:#5a7396;--pri:#2a8cf0;--pri2:#7b5cf0;--pink:#ff7eb6;--ok:#d9f7e4;--okb:#25b866;--bad:#ffe0e5;--badb:#ee4a68;--line:#cfe5fa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#10294f;--bg2:#1c3f7a;--bg3:#3a2a6e;--card:#162a4cee;--ink:#e8f2ff;--mut:#9db8de;--ok:#14452c;--bad:#521a28;--line:#2d4a7a}}
+:root[data-theme="dark"]{--bg1:#10294f;--bg2:#1c3f7a;--bg3:#3a2a6e;--card:#162a4cee;--ink:#e8f2ff;--mut:#9db8de;--ok:#14452c;--bad:#521a28;--line:#2d4a7a}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background-color:#b9e6ff;margin:0;min-height:100vh;font-family:"Nunito","Segoe UI",system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2) 55%,var(--bg3)) fixed;overflow-x:hidden}
+.snow{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:0;overflow:hidden}
+.snow i{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.wrap{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:16px}
+.card{background:var(--card);border-radius:26px;padding:22px 18px;box-shadow:0 12px 40px #1b5fa855;backdrop-filter:blur(8px);animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.hide{display:none}
+h1{margin:6px 0;font-size:30px;font-size:clamp(26px,8vw,40px);line-height:1.1;text-align:center;background:linear-gradient(90deg,var(--pri),var(--pri2),var(--pink));color:#2a8cf0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{text-align:center;color:var(--mut);font-weight:700;margin:0 0 14px}
+.deco{text-align:center;font-size:44px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+input{width:100%;font:inherit;font-size:18px;padding:14px 16px;border-radius:16px;border:2px solid var(--line);background:#fff;color:#1b3a63;margin:10px 0;outline:none}
+input:focus{border-color:var(--pri)}
+.badge{text-align:center;margin:6px 0 14px;font-weight:800;color:var(--pri2)}
+.btn{display:block;width:100%;font:inherit;font-weight:800;font-size:18px;letter-spacing:.5px;color:#fff;border:0;border-radius:18px;padding:16px;margin-top:12px;cursor:pointer;background:linear-gradient(90deg,var(--pri),var(--pri2));box-shadow:0 6px 18px #5a6cf055;transition:transform .15s}
+.btn:active{transform:scale(.97)}.btn.alt{background:linear-gradient(90deg,var(--pink),var(--pri2))}
+.top{display:flex;justify-content:space-between;font-weight:800;color:var(--mut);margin-bottom:8px}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
+.bar b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pri),var(--pink));border-radius:9px;transition:width .5s}
+.tag{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--pri2);padding:4px 12px;border-radius:20px}
+.q{font-size:20px;font-size:clamp(19px,5vw,23px);font-weight:800;margin:12px 0 14px;line-height:1.35}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:17px;font-weight:700;color:var(--ink);background:#f4faffcc;border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;cursor:pointer;transition:.15s}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{background:#1d3560}}
+.opt:active{transform:scale(.98)}
+.opt.ok{background:var(--ok);border-color:var(--okb)}.opt.bad{background:var(--bad);border-color:var(--badb);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fb{border-radius:16px;padding:12px 14px;margin-top:6px;font-weight:700;line-height:1.4;animation:pop .3s}
+.fb.ok{background:var(--ok)}.fb.bad{background:var(--bad)}
+.ring{position:relative;width:190px;height:190px;margin:10px auto}
+.ring svg{transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:16;stroke-linecap:round}
+#arc{transition:stroke-dashoffset 1.6s ease}
+.pct{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900}
+.grade{text-align:center;font-size:30px;font-weight:900;margin:6px 0}
+.stats{display:flex;margin:10px -5px 0}.stats div{flex:1;margin:0 5px;text-align:center;border-radius:16px;padding:12px;font-weight:800}
+.s1{background:var(--ok)}.s2{background:var(--bad)}
+.rv{border:2px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px;line-height:1.4}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<div class="wrap">
+
+<section class="card" id="s-start">
+<div class="deco">🎄⛄🎄</div>
+<h1>WINTER GRAMMAR CHALLENGE ❄️</h1>
+<p class="sub">Past Continuous Test</p>
+<input id="name" placeholder="Введи своё имя" maxlength="30" autocomplete="given-name">
+<div class="badge">❄️ 25 вопросов ❄️</div>
+<button class="btn" id="go">START TEST</button>
+</section>
+
+<section class="card hide" id="s-quiz">
+<div class="top"><span id="cnt">1/25</span><span id="sc">⭐ 0</span></div>
+<div class="bar"><b id="bar"></b></div>
+<span class="tag" id="tag"></span>
+<div class="q" id="q"></div>
+<div id="opts"></div>
+<div id="fb"></div>
+<button class="btn hide" id="next">NEXT ➜</button>
+</section>
+
+<section class="card hide" id="s-res">
+<div class="deco">⛄</div>
+<h1 id="rn"></h1>
+<div class="ring"><svg width="190" height="190" viewBox="0 0 190 190"><circle cx="95" cy="95" r="80" stroke="var(--line)"/><circle id="arc" cx="95" cy="95" r="80" stroke="url(#g)" stroke-dasharray="502.65" stroke-dashoffset="502.65"/><defs><linearGradient id="g"><stop offset="0" stop-color="#2a8cf0"/><stop offset="1" stop-color="#ff7eb6"/></linearGradient></defs></svg><div class="pct" id="pct">0%</div></div>
+<div class="grade" id="grade"></div>
+<div class="stats"><div class="s1">✅ <span id="rc"></span><br>правильных</div><div class="s2">❌ <span id="wc"></span><br>неправильных</div></div>
+<button class="btn alt" id="rev">REVIEW MISTAKES</button>
+<button class="btn" id="retake">RETAKE TEST</button>
+</section>
+
+<section class="card hide" id="s-rev">
+<h1>Разбор ошибок</h1>
+<div id="rl"></div>
+<button class="btn" id="back">⬅ К результатам</button>
+</section>
+
+</div>
+<script>
+var Q=[
+["Choose the correct answer","At 8 p.m. yesterday I ___ TV.",["watched","was watching","were watching","am watching"],1,"Действие в определённый момент в прошлом: was/were + -ing. С I — was."],
+["Choose the correct answer","They ___ in the park at five o’clock.",["was playing","were playing","are playing","played"],1,"Подлежащее They → were + playing."],
+["Fill in the gaps","She ___ a letter when I came. (write)",["was writing","was writeing","was writting","were writing"],0,"Глагол на -e: e отбрасываем → writing. С She — was."],
+["Fill in the gaps","The kids ___ in the yard. (run)",["were runing","were running","was running","were runninging"],1,"Короткий глагол с одной гласной + согласной: согласную удваиваем → running."],
+["Fill in the gaps","He was ___ on the sofa. (lie)",["lieing","liing","lying","lyeing"],2,"Глагол на -ie: ie меняем на y → lying (как die → dying)."],
+["Find the mistake","We was dancing at the party.",["We","was","dancing","party"],1,"С we нужно were: We were dancing."],
+["Find the mistake","She wasn’t sleeping, she were reading.",["wasn’t","sleeping","were","reading"],2,"С she нужно was: she was reading."],
+["Find the mistake","She was knowing the answer.",["was → knew (глагол состояния)","knowing → know","Ошибок нет","She → Her"],0,"Глаголы состояния (know, want, like) обычно не используются в Continuous: She knew the answer."],
+["Make a negative sentence","They were watching a film.",["They weren’t watching a film.","They wasn’t watching a film.","They didn’t watching a film.","They weren’t watch a film."],0,"Отрицание: were + not = weren’t, и глагол с -ing."],
+["Make a negative sentence","I was talking to Ann.",["I didn’t talking to Ann.","I wasn’t talk to Ann.","I weren’t talking to Ann.","I wasn’t talking to Ann."],3,"С I — wasn’t + talking."],
+["Make a negative sentence","My dad was driving fast.",["My dad wasn’t driving fast.","My dad didn’t was driving fast.","My dad weren’t driving fast.","My dad wasn’t drive fast."],0,"Не нужен did: просто was + not (wasn’t) + -ing."],
+["Make a question","You were sleeping.",["Was you sleeping?","Were you sleeping?","Did you sleeping?","Were you sleep?"],1,"Вопрос: Were/Was выносим на первое место → Were you sleeping?"],
+["Make a question","She was crying.",["Did she crying?","Were she crying?","Was she crying?","Was she cry?"],2,"Was she crying? — вспомогательный глагол was идёт перед подлежащим."],
+["Wh-questions","— ___ was he sitting? — In the café.",["What","Where","Why","When"],1,"Ответ «В кафе» — место, значит Where."],
+["Wh-questions","— Why ___ she crying? — Because she lost her toy.",["were","did","was","is"],2,"С she — was: Why was she crying?"],
+["Wh-questions","Выбери правильный порядок слов:",["What Tom was doing?","What did Tom doing?","What was doing Tom?","What was Tom doing?"],3,"Порядок: Wh-слово + was/were + подлежащее + глагол-ing."],
+["Translate","Я смотрел фильм в 9 вечера.",["I watched a film at 9 p.m.","I was watching a film at 9 p.m.","I were watching a film at 9 p.m.","I am watching a film at 9 p.m."],1,"Процесс в конкретный момент в прошлом → I was watching."],
+["Translate","Они не спали, когда я пришёл.",["They weren’t sleeping when I arrived.","They wasn’t sleeping when I arrived.","They didn’t sleep when I was arriving.","They weren’t sleeping when I was arrive."],0,"Длительное действие — Past Continuous, короткое («пришёл») — Past Simple."],
+["Translate","Что ты делал вчера в шесть?",["What did you doing at six yesterday?","What was you doing at six yesterday?","What you were doing at six yesterday?","What were you doing at six yesterday?"],3,"С you — were: What were you doing...?"],
+["Past Continuous or Past Simple","When I ___ home, it was snowing.",["was arriving","arrived","were arriving","arrive"],1,"Короткое законченное действие, прервавшее фон — Past Simple: arrived."],
+["Past Continuous or Past Simple","While I ___, my brother called.",["cooked","were cooking","was cooking","cook"],2,"После while — длительный процесс: was cooking. Звонок — Past Simple."],
+["Past Continuous or Past Simple","While Mum ___ dinner, Dad ___ the table.",["cooked / laid","was cooking / was laying","was cooking / laid","cooked / was laying"],1,"Два действия одновременно → оба в Past Continuous."],
+["Trap!","He ___ a snowman when he fell and broke his arm.",["built","was building","were building","builds"],1,"Длительное действие (строил) было прервано коротким (упал) → was building."],
+["Trap!","Ann ___ the answer, so she didn’t ask for help. (know)",["was knowing","knew","were knowing","was know"],1,"Know — глагол состояния, в Continuous не употребляется: knew."],
+["Trap!","Which sentence is correct?",["Were you listen to me?","Was you listening?","Were you listening to me?","Did you listening?"],2,"Were you + listening: вопрос с you требует were и -ing."]
+];
+var i=0,score=0,wrong=[],name="",locked=false;
+var $=function(x){return document.getElementById(x)};
+function show(id){["s-start","s-quiz","s-res","s-rev"].forEach(function(s){$(s).classList.toggle("hide",s!=id)});window.scrollTo(0,0)}
+for(var k=0;k<32;k++){var f=document.createElement("i");f.textContent=["❄","❅","❆"][k%3];f.style.left=Math.random()*100+"%";f.style.fontSize=10+Math.random()*16+"px";f.style.animationDuration=7+Math.random()*9+"s";f.style.animationDelay=-Math.random()*12+"s";$("snow").appendChild(f)}
+function start(){name=$("name").value.trim()||"Student";i=0;score=0;wrong=[];show("s-quiz");ask()}
+function ask(){
+ var q=Q[i];locked=false;
+ $("cnt").textContent=(i+1)+"/"+Q.length;$("sc").textContent="⭐ "+score;
+ $("bar").style.width=(i/Q.length*100)+"%";
+ $("tag").textContent=q[0];$("q").textContent=q[1];
+ $("fb").innerHTML="";$("next").classList.add("hide");
+ $("next").textContent=i==Q.length-1?"SHOW RESULTS 🏆":"NEXT ➜";
+ var o=$("opts");o.innerHTML="";
+ q[2].forEach(function(t,n){var b=document.createElement("button");b.className="opt";b.textContent=t;b.onclick=function(){pick(n)};o.appendChild(b)});
+}
+function pick(n){
+ if(locked)return;locked=true;
+ var q=Q[i],bs=$("opts").children,ok=n==q[3];
+ bs[q[3]].classList.add("ok");
+ if(ok){score++;$("sc").textContent="⭐ "+score}else{bs[n].classList.add("bad");wrong.push({i:i,pick:n})}
+ $("fb").innerHTML='<div class="fb '+(ok?"ok":"bad")+'">'+(ok?"✅ Правильно! ":"❌ Неверно. Правильный ответ: «"+q[2][q[3]]+"». ")+q[4]+"</div>";
+ $("bar").style.width=((i+1)/Q.length*100)+"%";
+ $("next").classList.remove("hide");
+}
+function next(){i++;if(i<Q.length)ask();else finish()}
+function finish(){
+ var p=Math.round(score/Q.length*100),g=p>=90?"Excellent! 🏆":p>=75?"Very good! ⭐":p>=60?"Good job! ❄️":p>=40?"Keep practising! 💙":"Let’s study more! ☃️";
+ $("rn").textContent=name;$("grade").textContent=g;
+ $("rc").textContent=score;$("wc").textContent=Q.length-score;
+ $("rev").classList.toggle("hide",wrong.length==0);
+ show("s-res");$("arc").style.strokeDashoffset=502.65;$("pct").textContent="0%";
+ setTimeout(function(){$("arc").style.strokeDashoffset=502.65*(1-p/100);
+  var c=0,t=setInterval(function(){c+=Math.max(1,Math.round(p/40));if(c>=p){c=p;clearInterval(t)}$("pct").textContent=c+"%"},35)},150);
+}
+function review(){
+ var h="";wrong.forEach(function(w){var q=Q[w.i];
+  h+='<div class="rv"><b>'+(w.i+1)+". "+q[1]+'</b><br>❌ Твой ответ: '+q[2][w.pick]+'<br>✅ Правильно: '+q[2][q[3]]+'<br><i>'+q[4]+"</i></div>"});
+ $("rl").innerHTML=h;show("s-rev");
+}
+$("go").onclick=start;$("next").onclick=next;$("rev").onclick=review;
+$("back").onclick=function(){show("s-res")};
+$("retake").onclick=function(){$("name").value=name=="Student"?"":name;show("s-start")};
+</script>
+</body>
+</html>
